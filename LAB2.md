@@ -1,27 +1,28 @@
-Foldery
+Foldery:
 
 1. Launch
--dynamic.launch -> uruchamia ruchomą wersję robota 
--static.launch  -> uruchamia nieruchomą wersję robota 
+    -dynamic.launch -> uruchamia ruchomą wersję robota 
+    -static.launch  -> uruchamia nieruchomą wersję robota 
+    //serwer parametrów, w tym parametrów "robot_description", które są załadowane z pliku static.urdf lub dynamic.urdf
+    //uruchamia node: "robot_state_publisher" , "rviz" i dla wersji ruchomej także: "joint_state_publisher"
 
 2. scitps
--dh2urdf.py -> program przelicza wartości zdefiniowane w DH do URDF. Pobiera je z dh a zapisuje w urdf
+    -dh2urdf.py -> program przelicza wartości zdefiniowane w DH do URDF. Pobiera je z dh.json a zapisuje w urdf.yaml
 
 3. urdf
--dynamic.urdf -> manipulator ruchomy (możliwość manewrowania) 
--static.urdf  -> manipulator nieruchomy 
+    -dynamic.urdf -> manipulator ruchomy (możliwość manewrowania) 
+    -static.urdf  -> manipulator nieruchomy 
+    //część danych ładują z pliku: urdf.yaml
 
 4. yaml
--dh.json ->  tutaj należy wpisać wartości w notacji DH 
--urdf.yaml    -> porametry w notacji URDF
+    -dh.json ->  tutaj należy wpisać wartości w notacji DH 
+    -urdf.yaml    -> porametry w notacji URDF
 
 **ODPALANIE**
-cd catkin_ws/
-source devel/setup.bash
-cd src/obrepalski_szczytko/lab_two/
-python dh2urdf.py
+    source catkin_ws/devel/setup.bash
+    cd .../obrepalski_szczytko/lab_two/scripts
+    python dh2urdf.py
 
-cd catkin_ws/
-roslaunch lab_two dynamic.launch / roslaunch lab_two static.launch
+    roslaunch lab_two dynamic.launch / roslaunch lab_two static.launch
 
-potem należy add->RobotModel-> OK
+    w oknie Rviz należy kliknąć: add  ->  RobotModel  -> OK
