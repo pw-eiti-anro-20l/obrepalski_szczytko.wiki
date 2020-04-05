@@ -19,8 +19,11 @@ Foldery:
     -urdf.yaml    -> porametry w notacji URDF
 
 **ODPALANIE**
+
     source catkin_ws/devel/setup.bash
+
     cd .../obrepalski_szczytko/lab_two/scripts
+
     python dh2urdf.py
 
     roslaunch lab_two dynamic.launch / roslaunch lab_two static.launch
