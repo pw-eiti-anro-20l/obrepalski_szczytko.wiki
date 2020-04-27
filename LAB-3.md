@@ -1,0 +1,2 @@
+ABY POPRAWNIE URUVHOMIĆ:
+1) cd catkin_ws
