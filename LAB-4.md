@@ -12,7 +12,7 @@ w pierwszej konsoli:
 
 w drugiej konsoli:
 
->>roslaunch joint.launch
+>>roslaunch lab_4 joint.launch
 
 w trzeciej konsoli:
 
