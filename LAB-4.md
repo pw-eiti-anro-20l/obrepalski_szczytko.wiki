@@ -23,3 +23,5 @@ w trzeciej konsoli:
 lub 
 
 >>.../oint_control_srv poly/lin x y z roll pitch yaw t
+
+WYNIKI TESTÓW W FOLDERZE TEST
