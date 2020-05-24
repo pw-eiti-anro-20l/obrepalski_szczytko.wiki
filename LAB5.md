@@ -11,7 +11,7 @@ Odpowiednio w pierwszym, drugim oraz trzecim oknie:
 
 ***
 ### 1
-`roslaunch robo.launch`
+`roslaunch lab_5  robo.launch`
 
 ***
 ### 2
