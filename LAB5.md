@@ -57,3 +57,17 @@ square/elipse a b x y z krotność
 ## Wizualizacja wyników 
 
 ***
+![](https://github.com/pw-eiti-anro-20l/obrepalski_szczytko/blob/master/l5r4.PNG)
+![](https://github.com/pw-eiti-anro-20l/obrepalski_szczytko/blob/master/l5r5.PNG)
+![](https://github.com/pw-eiti-anro-20l/obrepalski_szczytko/blob/master/l5r8.PNG)
+
+## Struktura 
+
+***
+
+![](https://github.com/pw-eiti-anro-20l/obrepalski_szczytko/blob/master/rosgraphL5c.png)
+
+
+***
+
+![](https://github.com/pw-eiti-anro-20l/obrepalski_szczytko/blob/master/rosgraphL5b.png)
