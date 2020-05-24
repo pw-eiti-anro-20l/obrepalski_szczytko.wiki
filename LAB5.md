@@ -1,0 +1,1 @@
+Wiki do labek 5
