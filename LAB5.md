@@ -52,7 +52,10 @@ square/elipse a b x y z krotność
 `rosservice call /oint_control_srv lin 2 2 0.1 0 0 0 2`
 
 ***
+## Działanie
 
+***
+Jeśli zadamy robotowi punkt spoza jego zasięgu to robot będzie "śledził" zadaną pozycję tak długo jak to możliwe, potem zatrzyma się. Przestrzeń operacyjna robota jest pierścieniem (domyślnie wymiary pierścienia to r=1 R=3 h=0.5 )
 
 ## Wizualizacja wyników 
 
